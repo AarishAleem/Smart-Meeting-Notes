@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+uploads/*
+meetings.db
+transcript.txt
+output.json
+.env
+.venv/
